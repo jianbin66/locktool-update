@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2",
+  "versionCode": 13,
+  "versionName": "1.3",
   "apkUrl": "https://cdn.jsdelivr.net/gh/jianbin66/locktool-update@main/locktool.apk",
-  "notes": "在线更新托管上线"
+  "notes": "备份/在线更新/网络接口收进隐藏菜单"
 }
